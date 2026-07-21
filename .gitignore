@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit: GNSS Spoofing Detector Engine with ESP-NOW & Python Voice AI"
+git branch -M main
+git remote add origin https://github.com/hamzalabib1234-pixel/GNSS-Spoofing-Detector.git
+git push -u origin main
